@@ -1,0 +1,75 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#navbar{
+    height: 75px;
+    width: 100%;
+    background-color: rgb(55, 15, 214);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+#game{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+    gap: 10px;
+    margin-top: 30px;
+}
+#game img{
+    height: 20vh;
+    width: 20vh;
+    border-radius:100px;
+    overflow: hidden;
+    gap: 40px;
+}
+img:hover{
+    cursor: pointer;
+    background-color: black 10px;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: white;
+}
+#rock{
+    overflow: hidden;
+}
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 5rem;
+    gap: 2rem;
+}
+.msg-container{
+    height: 100px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin: 3rem;
+    background-color: black;
+    color: white;
+}
+#msg{
+    font-size: 2rem;
+    align-items: center;
+}
+button{
+    border-radius: 50%;
+}
